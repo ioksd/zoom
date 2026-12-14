@@ -1,0 +1,33 @@
+{
+    "geode": "6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "zoommod.zoom",
+    "name": "Zoom",
+    "version": "v1.0.0",
+    "developer": "ZoomMod",
+    "description": "Zoom in and out in the editor with keybinds.",
+    "settings": {
+        "zoom-in": {
+            "type": "keybind",
+            "name": "Zoom In",
+            "default": "Alt+X",
+            "category": "editor"
+        },
+        "zoom-out": {
+            "type": "keybind",
+            "name": "Zoom Out",
+            "default": "Alt+Z",
+            "category": "editor"
+        },
+        "zoom-step": {
+            "type": "float",
+            "name": "Zoom Step",
+            "description": "How much one press changes the zoom",
+            "default": 0.1,
+            "min": 0.05,
+            "max": 1.0
+        }
+    }
+}
